@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  meta charset="UTF-8">
+  meta name= "viewport"
+  content= "width=device width, initial scale=1.0">
+  <link rel="stylesheet" href="calculator.css">
+  <title>Calculator</title>
+</head>
+
+
+<body>
+
+  <form>
+  <label for="fname">First number:</label>
+  <input type="number" id="num1" name="firstNumber">
+  <br><br>
+  <label for="lname">Second number:</label>
+  <input type="number" id="num2" name="secondNumber"><br><br>
+</form>
+    
+  <button onclick="calculate('+')">Add</button>
+  <button onclick="calculate('-')">Subtract</button>
+  <button onclick="calculate('*')">Multiply</button>
+  <button onclick="calculate('/')">Divide</button>
+
+  <p id="result">
+    Result</p>
+  </p>
+
+  <script type='text/javascript' src='calculator.js'></script>
+
+  </body>
